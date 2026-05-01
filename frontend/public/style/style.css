@@ -1,0 +1,811 @@
+/* root */
+:root {
+    --hitam: #333333;
+    --hitam-pudar: #464646;
+    --abu: #706C61;
+    --coklat-gelap: #443737;
+    --coklat-gelap-pudar: #504343;
+    --putih-awan: #ededed;
+    --putih: #FFFFFF;
+    --biru: #34B3F1;
+    --biru-pudar: #54c2fa;
+    --biru-tua: #003049;
+    --merah: #D62828;
+    --merah-pudar: #ec4a4a;
+    --hijau: #59CE8F;
+    --hijau-pudar: #70d9a8;
+    --oranye: #F77F00;
+    --kuning: #FCBF49;
+    --kuning-pudar: #ffd176;
+}
+
+/* tag global */
+
+textarea {
+    resize: vertical;
+    width: 99%;
+}
+
+a {
+    color: var(--putih);
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.hidden {
+    display: none;
+}
+
+.text-img {
+    width: 16px;
+    display: inline-block;
+    height: 16px;
+}
+
+.icon-img-2x {
+    width: 50px;
+    height: 50px;
+}
+
+/* Navbar */
+
+.icon-img {
+    width: 25px;
+    height: 25px;
+}
+
+.contact-avatar {
+    display: block;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--putih);
+}
+
+.contact-name-cell {
+    text-align: center;
+}
+
+.navbar-text {
+    margin-right: 20px;
+    display: block;
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--putih);
+}
+
+.avatar-preview {
+    position: absolute;
+    top: 120px;
+    left: 75px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px dashed var(--putih);
+    padding: 3px;
+    background-color: var(--hitam);
+}
+
+.popup-form .avatar-preview {
+    position: static;
+    margin: 10px auto 0;
+    display: block;
+}
+
+.img-input_container {
+    position: absolute;
+    transform: translate(-135%, 70%);
+}
+
+.img-input_container label {
+    display: block;
+    cursor: pointer;
+    background-color: var(--hitam);
+    padding: 10px 20px;
+    border-radius: 4px;
+    color: var(--putih);
+}
+
+#gambar {
+    display: none;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.login-card input[type="file"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid var(--hitam-pudar);
+    background-color: var(--putih);
+}
+
+.logout-toggle {
+    margin-left: 20px;
+    background-color: var(--merah);
+    color: var(--putih);
+    padding: 10px 15px;
+    border-radius: 3px;
+    border: 1px solid var(--hitam);
+}
+
+.login-logout-container {
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    background-color: var(--hitam);
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--putih);
+    text-decoration: none;
+}
+
+.navbar a {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid var(--putih);
+}
+.navbar a:hover {
+    background-color: var(--putih);
+    color: var(--hitam);
+    transition: all 0.3s ease;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid var(--putih);
+}
+
+/* Header */
+.header {
+    margin: 10px;
+    background-color: var(--abu);
+    color: var(--putih);
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.information-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.information-container .information-data-container {
+    border: 1px solid var(--putih-awan);
+    border-radius: 15px;
+    padding: 4px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.information-container img {
+    display: block;
+    border-right: 1px solid var(--putih-awan);
+    margin-right: 5px;
+}
+
+.information-text-container p, .information-text-container h2 {
+    margin: 0;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--hitam);
+    color: var(--putih);
+    padding: 20px;
+    text-align: center;
+}
+
+/* ---------------------------------------------
+ Login form
+------------------------------------------------ */
+
+.register-link {
+    color: var(--biru-pudar);
+    display: block;
+    margin-top: 30px;
+}
+
+.index-link small{
+    gap: 4px;
+    display: flex;
+    align-items: center;
+    height: 15px;
+    margin-top: 10px;
+    color: var(--putih-awan);
+}
+
+.body-login {
+    background-color: var(--hitam);
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.login-card {
+    position: relative;
+    color: var(--putih);
+    background-color: var(--abu);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 20pxx;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--biru);
+    color: var(--putih);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background-color: var(--biru-pudar);
+    transition: all 0.3s ease;
+}
+
+.form-container {
+    width: 290px;
+    padding: 20px;
+}
+
+.doodle-card {
+    width: 280px;
+    overflow: hidden;
+}
+
+.doodle-card .login {
+    width: 100%;
+    display: block;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.doodle-card .register {
+    filter: blur(10px);
+    width: 100%;
+    display: block;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+/* Popup */
+.popup {
+    z-index: 99;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup button.close-popup-btn {
+    background-color: var(--hitam);
+    color: var(--putih);
+    transition: all 0.3s ease;
+}
+
+.popup button.close-popup-btn:hover {
+    background-color: var(--hitam-pudar);
+}
+
+.popup-content {
+    min-width: 300px;
+    background-color: var(--abu);
+    border-bottom: 1px solid var(--hitam);
+    border-right: 1px solid var(--hitam);
+    color: var(--putih);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-detail-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 16px;
+    border: 2px solid var(--putih);
+}
+
+.popup-content h2 {
+    padding: 10px;
+    border-bottom: 1px solid var(--putih-awan);
+    margin-bottom: 10px;
+}
+
+.popup-content #popup_message {
+    margin-bottom: 20px;
+}
+
+.popup-content button {
+    padding: 6px 16px;
+    border: 1px solid var(--putih);
+    background-color: var(--putih);
+    color: var(--hitam);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.popup-content button:hover {
+    background-color: var(--putih-awan);
+    transition: all 0.3s ease;
+}
+
+.informasi-kontak {
+    text-align: left;
+}
+
+/* popup form */
+
+.popup-form {
+    width: 300px;
+    margin: 10px;
+    text-align: left;
+}
+
+.popup-form p {
+    margin: 0;
+    color: var(--putih-awan);
+    text-align: center;
+}
+
+.popup-form #foto {
+    display: none;
+}
+
+.popup-form input {
+    margin: 5px 0;
+}
+
+/* confirmation popup */
+.confirmation-popup .popup-content {
+    text-align: center;
+}
+
+.confirmation-popup .popup-content p {
+    margin-bottom: 20px;
+}
+
+.confirmation-popup .popup-content button {
+    margin: 0 10px;
+}
+
+button.confirm-toggle {
+    background-color: var(--biru);
+    border: 1px solid var(--biru);
+    transition: all 0.3s ease;
+    color: var(--putih-awan);
+}
+
+button.confirm-toggle:hover {
+    background-color: var(--biru-pudar);
+}
+
+button.cancel-toggle {
+    background-color: var(--merah);
+    border: 1px solid var(--merah);
+    transition: all 0.3s ease;
+    color: var(--putih-awan);
+}
+
+button.cancel-toggle:hover {
+    background-color: var(--merah-pudar);
+}
+
+
+/* tabel kontak */
+
+/* search */
+    
+.search-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    display: block;
+    padding: 10px;
+    border: 1px solid var(--abu);
+    border-right: none;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.search-button {
+    display: block;
+    margin-bottom: 10px;
+    padding: 0px 20px;
+    background-color: var(--hitam);
+    color: var(--putih);
+    border: none;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    cursor: pointer;
+}
+
+.tabel-container {
+    min-height: 45vh;
+    padding: 50px 400px;
+}
+
+.tabel-kontak {
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    text-align: left;
+}
+
+.tabel-kontak tr th {
+    border-bottom: 1px solid black;
+    padding: 20px 10px;
+}
+
+.tabel-kontak tr td {
+    border-bottom: 1px solid black;
+    padding: 10px 10px;
+}
+
+.tabel-kontak tr td button {
+    border: none;
+    background-color: var(--hitam);
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 6px 12px;
+    color: var(--putih);
+}
+
+.tabel-kontak tr td button:hover {
+    background-color: var(--abu);
+}
+
+.login-to-view, .btn_detail_kontak {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 2px;
+    background-color: var(--abu);
+    color: var(--putih);
+    padding: 10px 15px;
+    border-radius: 3px;
+    border: 1px solid var(--hitam);
+}
+
+/* --------------------------------------------
+    Style untuk halaman admin
+--------------------------------------------- */
+
+/* form input */
+
+.popup-form {
+    margin: 10px;
+    text-align: left;
+}
+
+.popup-form input[type="text"] {
+    margin: 5px 0;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.popup-form .confirm-toggle {
+    background-color: var(--biru);
+    border: 1px solid var(--biru);
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    color: var(--putih-awan);
+}
+
+.popup-form .confirm-toggle:hover {
+    background-color: var(--biru-pudar);
+}
+
+.popup-form .cancel-toggle {
+    background-color: var(--merah);
+    border: 1px solid var(--merah);
+    transition: all 0.3s ease;
+    color: var(--putih-awan);
+}
+
+.popup-form .cancel-toggle:hover {
+    background-color: var(--merah-pudar);
+}
+
+.form-btn-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* sidebar */
+
+.admin-body-container {
+    display: flex;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--hitam);
+    color: var(--putih);
+    padding: 20px;
+    width: 200px;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color: var(--hitam-pudar);
+    color: var(--putih-awan);
+    transition: all 0.3s ease;
+}
+
+.sidebar a.active {
+    background-color: var(--hitam-pudar);
+    color: var(--putih-awan);
+    transition: all 0.3s ease;
+}
+
+.sidebar .admin-logout-toggle {
+    text-align: center;
+    margin: auto 0 200px 0;
+    padding: 10px 15px;
+    background-color: var(--merah);
+    color: var(--putih);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.sidebar .admin-logout-toggle:hover {
+    background-color: var(--merah);
+    color: var(--putih-awan);
+    transition: all 0.3s ease;
+}
+
+.version {
+    margin-top: auto;
+    display: block;
+}
+
+/* admin content */
+
+.admin-content {
+    background-color: var(--putih-awan);
+    flex: 1;
+    padding: 20px;
+}
+
+/* dashboard */
+
+.data-pengguna {
+    display: flex;
+    padding: 30px;
+    gap: 20px;
+}
+
+.data-pengguna div {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--putih);
+    color: var(--hitam);
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+}
+
+.total-kontak {
+    border-bottom: 5px solid var(--biru);
+}
+
+.total-admin {
+    border-bottom: 5px solid var(--abu);
+}
+
+.total-user {
+    border-bottom: 5px solid var(--hijau);
+}
+
+.sambutan {
+    margin: 20px 50px;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #d9d9d9;
+}
+
+/* kelola kontak */
+
+.aksi-kontak-tabel-container {
+    display: flex;
+    width: 100%;
+}
+
+.kelola-kontak header {
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.kelola-kontak header div {
+    text-align: left;
+}
+
+.container-kelola-kontak {
+    padding: 30px 0px;
+}
+
+.tabel-kelola-kontak {
+    background-color: var(--putih);
+    box-shadow: 1px 2px 8px var(--abu);
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+}
+
+.tabel-kelola-kontak tr:first-child th {
+    border: 1px solid var(--hitam);
+    background-color: var(--hitam);
+    color: var(--putih);
+    padding: 8px 20px;
+}
+
+.tabel-kelola-kontak tr td {
+    padding: 8px 20px;
+}
+
+.kontak-edit-toggle {
+    color: var(--putih-awan);
+    padding: 4px 8px;
+    border-radius: 4px;
+    box-shadow: 1px 2px 2px var(--hitam-pudar);
+    border: 2px solid var(--kuning);
+    background-color: var(--kuning);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 5px;
+}
+
+.kontak-edit-toggle:hover {
+    transform: translate(0,-2px);
+    background-color: var(--kuning-pudar);
+}
+
+.kontak-delete-toggle {
+    color: var(--putih-awan);   
+    padding: 4px 8px;
+    border-radius: 4px;
+    box-shadow: 1px 2px 2px var(--hitam-pudar);
+    border: 2px solid var(--merah);
+    background-color: var(--merah);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 5px;
+}
+
+.kontak-delete-toggle:hover {
+    transform: translate(0,-2px);
+    background-color: var(--merah-pudar);
+}
+
+.user-delete-toggle {
+    color: var(--putih-awan);   
+    padding: 4px 8px;
+    border-radius: 4px;
+    box-shadow: 1px 2px 2px var(--hitam-pudar);
+    border: 2px solid var(--merah);
+    background-color: var(--merah);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 5px;
+}
+
+.user-delete-toggle:hover {
+    transform: translate(0,-2px);
+    background-color: var(--merah-pudar);
+}
+
+.tambah-kontak-toggle {
+    cursor: pointer;
+    margin: 10px;
+    color: var(--putih);
+    display: block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background-color: var(--biru);
+    border: none;
+}
+
+/* manajemen users */
+
+.user-verify-toggle {
+    color: var(--putih-awan);   
+    padding: 4px 8px;
+    border-radius: 4px;
+    box-shadow: 1px 2px 2px var(--hitam-pudar);
+    border: 2px solid var(--hijau);
+    background-color: var(--hijau);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 5px;
+}
+
+.user-verify-toggle:hover {
+    transform: translate(0,-2px);
+    background-color: var(--hijau-pudar);
+}
+
+.aksi-vertifikasi-container {
+    display: flex;
+}
